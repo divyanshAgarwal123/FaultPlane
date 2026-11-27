@@ -1,0 +1,240 @@
+{
+  "issue": "https://github.com/devloperdevesh/FaultPlane/issues/399",
+  "sourceHead": "dd4cf0bef3a6eb85d55edb5df251995df41e4eee",
+  "sourceBase": "0f17e2018276dc82528e4385314f945f074e40ec",
+  "build": "Next.js production",
+  "unitTestsPassed": 69,
+  "browserScenariosPassed": 24,
+  "scenarios": [
+    {
+      "mode": "production",
+      "size": "compact",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "compact",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "compact",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "desktop",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "desktop",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "desktop",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "tablet",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "tablet",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "tablet",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "mobile",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "mobile",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "production",
+      "size": "mobile",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "compact",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "compact",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "compact",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "desktop",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "desktop",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "desktop",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "tablet",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "tablet",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "tablet",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "mobile",
+      "route": "/login",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "mobile",
+      "route": "/signup",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    },
+    {
+      "mode": "development",
+      "size": "mobile",
+      "route": "/forgot-password",
+      "responsive": true,
+      "nativeValidation": true,
+      "noCredentialSubmission": true
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "login-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "0f3dd1598f92e5133c1927ad6a1ffc82b973032efe97d85567f20a66baca239c"
+    },
+    {
+      "name": "login-mobile.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "d635e1c1743cd6663acb619e5cc6bb3007210abecf6960afe30d48644553efcf"
+    },
+    {
+      "name": "reset-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c2ed64fca31c5e35410b83c3cb32cb56f6c8467798d20979bfb847ddcf6a7431"
+    },
+    {
+      "name": "reset-mobile.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "0e7c09a0c76a73be0ad1bafc4814b7d202ab3a9775cc9b93dd376ba6e1438861"
+    },
+    {
+      "name": "signup-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "e772c5b97f9102ec0e13a5c576d909358b9d5aa3daf94e857a853eb611cb7ddd"
+    },
+    {
+      "name": "signup-mobile.png",
+      "width": 390,
+      "height": 844,
+      "sha256": "ef247ca691d607cdbd7bcbca576addd94928ec94cf7d15ed211e143bd82c1d0d"
+    }
+  ]
+}
