@@ -1,240 +1,30 @@
 {
-  "issue": "https://github.com/devloperdevesh/FaultPlane/issues/399",
-  "sourceHead": "dd4cf0bef3a6eb85d55edb5df251995df41e4eee",
-  "sourceBase": "0f17e2018276dc82528e4385314f945f074e40ec",
-  "build": "Next.js production",
-  "unitTestsPassed": 69,
-  "browserScenariosPassed": 24,
-  "scenarios": [
-    {
-      "mode": "production",
-      "size": "compact",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "compact",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "compact",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "desktop",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "desktop",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "desktop",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "tablet",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "tablet",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "tablet",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "mobile",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "mobile",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "production",
-      "size": "mobile",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "compact",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "compact",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "compact",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "desktop",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "desktop",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "desktop",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "tablet",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "tablet",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "tablet",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "mobile",
-      "route": "/login",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "mobile",
-      "route": "/signup",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    },
-    {
-      "mode": "development",
-      "size": "mobile",
-      "route": "/forgot-password",
-      "responsive": true,
-      "nativeValidation": true,
-      "noCredentialSubmission": true
-    }
+  "sourceHead": "56e02f112c6aacce3b4360c84bc0d9a14edf44ad",
+  "sourceParents": [
+    "dd4cf0bef3a6eb85d55edb5df251995df41e4eee",
+    "89f2f745eaa561106f04de46720623b0dc3e6584"
   ],
-  "screenshots": [
-    {
-      "name": "login-desktop.png",
-      "width": 1440,
-      "height": 900,
-      "sha256": "0f3dd1598f92e5133c1927ad6a1ffc82b973032efe97d85567f20a66baca239c"
-    },
-    {
-      "name": "login-mobile.png",
-      "width": 390,
-      "height": 844,
-      "sha256": "d635e1c1743cd6663acb619e5cc6bb3007210abecf6960afe30d48644553efcf"
-    },
-    {
-      "name": "reset-desktop.png",
-      "width": 1440,
-      "height": 900,
-      "sha256": "c2ed64fca31c5e35410b83c3cb32cb56f6c8467798d20979bfb847ddcf6a7431"
-    },
-    {
-      "name": "reset-mobile.png",
-      "width": 390,
-      "height": 844,
-      "sha256": "0e7c09a0c76a73be0ad1bafc4814b7d202ab3a9775cc9b93dd376ba6e1438861"
-    },
-    {
-      "name": "signup-desktop.png",
-      "width": 1440,
-      "height": 900,
-      "sha256": "e772c5b97f9102ec0e13a5c576d909358b9d5aa3daf94e857a853eb611cb7ddd"
-    },
-    {
-      "name": "signup-mobile.png",
-      "width": 390,
-      "height": 844,
-      "sha256": "ef247ca691d607cdbd7bcbca576addd94928ec94cf7d15ed211e143bd82c1d0d"
-    }
-  ]
+  "upstreamBase": "89f2f745eaa561106f04de46720623b0dc3e6584",
+  "sourceBlobs": {
+    "ui/components/admin/AuthScreen.tsx": "f25b1a23e6fa1370ed4e84702cdb1f2846e2996e",
+    "ui/app/globals.css": "d9bbbab612c75a92d786f9dd82b2856ae33df7af",
+    "ui/public/icon.png": "2bc2d5aab3582f464a9a33bf7e4e236ed054e960"
+  },
+  "scope": "Login, signup and password reset use the upstream branding. OAuth controls are disabled until configured and credential previews do not send credentials.",
+  "checks": {
+    "unitTestsPassed": 69,
+    "browserCasesPassed": 24,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "lintErrors": 0,
+    "lintWarnings": 30
+  },
+  "screenshots": {
+    "login-desktop.png": "fe155e9e773407dae66260b3a2d4b3a8bf6a0ace57225ca4821da0b277bf10ee",
+    "login-mobile.png": "285167a7246fe02f255a8920c8665839d4b203d2c3e56c76a2b4a510657bd106",
+    "reset-desktop.png": "c0f8f1e94a35064bfbcfee12a5d05e8691ddac77ae051771aabdd409823ba3a7",
+    "reset-mobile.png": "5487bd1884edc836fba0bdea47b0b92346b8813ea1e70f7a6b9782d57f869dd6",
+    "signup-desktop.png": "353097d05283d567ce6b3cb89af10c19f775238384093ce1bb3cd745563c0fa0",
+    "signup-mobile.png": "3686b181da65edd6c5655005f2af677ef367a274f1268b748fefa2dba78bb53a"
+  }
 }
