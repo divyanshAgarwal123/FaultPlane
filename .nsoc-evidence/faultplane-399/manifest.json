@@ -1,30 +1,58 @@
 {
-  "sourceHead": "56e02f112c6aacce3b4360c84bc0d9a14edf44ad",
+  "sourceHead": "d1d3ef0a6ef626e2c656db6d334ff16bbf2994ff",
   "sourceParents": [
-    "dd4cf0bef3a6eb85d55edb5df251995df41e4eee",
-    "89f2f745eaa561106f04de46720623b0dc3e6584"
+    "56e02f112c6aacce3b4360c84bc0d9a14edf44ad",
+    "46c835ff3359ee42376168397a156c0984a3cdac"
   ],
-  "upstreamBase": "89f2f745eaa561106f04de46720623b0dc3e6584",
+  "upstreamBase": "46c835ff3359ee42376168397a156c0984a3cdac",
+  "sourceTree": "bbe1d811739f0b8fe943966f425766e28918ccae",
+  "scope": "Current upstream Supabase flows and centered layout, with explicit labels, keyboard focus and narrow-screen provider layout.",
   "sourceBlobs": {
-    "ui/components/admin/AuthScreen.tsx": "f25b1a23e6fa1370ed4e84702cdb1f2846e2996e",
-    "ui/app/globals.css": "d9bbbab612c75a92d786f9dd82b2856ae33df7af",
-    "ui/public/icon.png": "2bc2d5aab3582f464a9a33bf7e4e236ed054e960"
-  },
-  "scope": "Login, signup and password reset use the upstream branding. OAuth controls are disabled until configured and credential previews do not send credentials.",
-  "checks": {
-    "unitTestsPassed": 69,
-    "browserCasesPassed": 24,
-    "typecheck": "passed",
-    "productionBuild": "passed",
-    "lintErrors": 0,
-    "lintWarnings": 30
+    "ui/app/globals.css": "e829cef26df3191140efc37241218643b1d28081",
+    "ui/components/admin/AuthScreen.tsx": "3468cb73a0fc74025873c7ca9d034d38968c0458"
   },
   "screenshots": {
-    "login-desktop.png": "fe155e9e773407dae66260b3a2d4b3a8bf6a0ace57225ca4821da0b277bf10ee",
-    "login-mobile.png": "285167a7246fe02f255a8920c8665839d4b203d2c3e56c76a2b4a510657bd106",
-    "reset-desktop.png": "c0f8f1e94a35064bfbcfee12a5d05e8691ddac77ae051771aabdd409823ba3a7",
-    "reset-mobile.png": "5487bd1884edc836fba0bdea47b0b92346b8813ea1e70f7a6b9782d57f869dd6",
-    "signup-desktop.png": "353097d05283d567ce6b3cb89af10c19f775238384093ce1bb3cd745563c0fa0",
-    "signup-mobile.png": "3686b181da65edd6c5655005f2af677ef367a274f1268b748fefa2dba78bb53a"
+    "login-desktop.png": {
+      "sha256": "d9e6ffd8af16e63bc474e12edbee511e72e186f22c65a7ae54437a418675dfec",
+      "bytes": 97751
+    },
+    "login-mobile.png": {
+      "sha256": "e681ef01d055868002126e992a981664bd35fe9cbc0b117067239f52767bbcf3",
+      "bytes": 72211
+    },
+    "signup-desktop.png": {
+      "sha256": "9f44e931a2b9b1244def7a1aba37fa6ee5ff3bacec20281f8306ed00a46ccc4c",
+      "bytes": 116047
+    },
+    "signup-mobile.png": {
+      "sha256": "b3fb67a28bb45461506fa0a55e238a4dbccc243f7cfac977504bd9c8b12acf9b",
+      "bytes": 87197
+    },
+    "reset-desktop.png": {
+      "sha256": "e8f7f1b5e416c04855a4317ea0aa3f9416cda5c70dd8ce517e6c9a4a931323ea",
+      "bytes": 80851
+    },
+    "reset-mobile.png": {
+      "sha256": "c2ea34fef3413fb30e8ea7a0f209a35e4be396add9de07f3938a885d79330bba",
+      "bytes": 56794
+    }
+  },
+  "checks": {
+    "node": "24.23.0",
+    "uiUnitTestsPassed": 132,
+    "uiTestFilesPassed": 11,
+    "typeCheckPassed": true,
+    "lintErrors": 0,
+    "lintWarnings": 28,
+    "productionBuildPassed": true,
+    "browserCasesPassed": 39,
+    "browserAuth": "Local loopback fixtures. Provider initiation and callback destinations were verified. Production identity-provider credentials and deployment were not used.",
+    "goFocused": [
+      "internal/api",
+      "internal/auth",
+      "internal/control",
+      "internal/gateway"
+    ],
+    "goFullMacOS": "Identical platform-specific daemon compile failures on the candidate and exact upstream parent."
   }
 }
