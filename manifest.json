@@ -1,0 +1,19 @@
+{
+  "pullRequest": "https://github.com/devloperdevesh/FaultPlane/pull/400",
+  "sourceHead": "56b4b67e0877e2e0641c4b79cb1f0ff9adef169d",
+  "ownerMain": "4a2fd0263a0dac982934a736a62a5c590aab6543",
+  "artifacts": {
+    "login-desktop.png": "3555e30c29c86eaf062b7dc0238afb4bd5a1f5f11c36902b052e555641cfd68b",
+    "login-mobile.png": "58303d405d3a18ab37859f21a0bf7e9d02753f132eb0d31ced7f3d73acfadffc",
+    "reset-desktop.png": "8841773000f8ce75b1fb0a63c77693b9ef5cad0353384f5801cbed6a483ae6c6",
+    "reset-mobile.png": "116152b675953b85dafb2b79d4103b4ddb45619c6092de6d051aeb4918e8419c",
+    "signup-desktop.png": "f9f600b21d8807a5169536dbb4d59b38af877a94c40e7e10a6621e47faeb4bd4",
+    "signup-mobile.png": "034e84669bcfb106d0c1792d8862d604cbe621e03d95aeba34cd6adaf5427372"
+  },
+  "sourceBlobs": {
+    "ui/app/globals.css": "2c702276108b446f4c770823b41a1bb801f75105",
+    "ui/components/admin/AuthScreen.tsx": "3450947f4b18b18b20990567fadc5ce53740b457"
+  },
+  "browserScenariosPassed": 39,
+  "fixture": "Loopback provider fixture, no external authentication."
+}
